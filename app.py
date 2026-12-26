@@ -12,6 +12,7 @@ def home():
     <html>
     <body style="text-align:center; padding:50px;">
         <h1>Sample Flask App</h1>
+        <h2>Version: {version}<h2>
     </body>
     </html>
     """
