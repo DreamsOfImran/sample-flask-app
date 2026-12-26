@@ -24,8 +24,8 @@ pipeline {
     stage('Push to Registry') {
       steps {
         echo "=== Push to Registry==="
-        sh "docker push ${REGISTRY}:${APP_NAME}:${BUILD_NUMBER}"
-        sh "docker push ${REGISTRY}:${APP_NAME}:latest"
+        sh "docker push ${REGISTRY}/${APP_NAME}:${BUILD_NUMBER}"
+        sh "docker push ${REGISTRY}/${APP_NAME}:latest"
       }
     }
 
