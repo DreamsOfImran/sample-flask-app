@@ -41,10 +41,9 @@ pipeline {
 
       }
     }
-
-    post {
-      success { echo 'Deployment Success!' }
-      failure { echo 'Pipeline failed!' }
-    }
+  }
+  post {
+    success { echo 'Deployment Success!' }
+    failure { echo 'Pipeline failed!' }
   }
 }
