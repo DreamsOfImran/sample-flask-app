@@ -18,5 +18,11 @@ def home():
     """
 
 
+def unused_function():
+    x = 1
+    y = 2
+    return None
+
+
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5002)
