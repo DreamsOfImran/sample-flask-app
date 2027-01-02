@@ -55,7 +55,7 @@ pipeline {
     stage('Docker Build') {
       steps {
         withCredentials([usernamePassword(credentialsId: 'dockerhub-creds', usernameVariable: 'DOCKER_USER', passwordVariable: 'DOCKER_PASS')]) {
-          sh 'docker build -t ${DOCKER_USER}/${APP_NAME}:${BUILD_NUMBER} -t ${DOCKER_USER}/${APP_NAME}:latest'
+          sh 'docker build -t ${DOCKER_USER}/${APP_NAME}:${BUILD_NUMBER} -t ${DOCKER_USER}/${APP_NAME}:latest .'
         }
       }
     }
